@@ -1,0 +1,13 @@
+model_name_or_path: /kaggle/input/deberta-v3-large
+max_length: 512
+lr: 1.5e-5
+head_lr: 1.0e-4
+llrd_decay: 0.92
+weight_decay: 0.02
+label_smoothing: 0.05
+provider_aux_weight: 0.20
+supcon_weight: 0.15
+awp_start_epoch: 2
+epochs: 6
+batch_size: 8
+grad_accum: 2

@@ -1,0 +1,14 @@
+competition: name-that-llm
+metric: balanced_accuracy
+num_classes: 18
+cv:
+  strategy: StratifiedGroupKFold
+  group_col: prompt_id
+  n_splits: 5
+  seed: 42
+hardware:
+  kaggle_accelerator: T4x2
+  precision: fp16
+  max_runtime_hours: 9.0
+  safe_infer_hours: 7.5
+  internet: false

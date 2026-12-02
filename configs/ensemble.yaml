@@ -1,0 +1,9 @@
+calibration:
+  temperature_scaling: true
+  logit_adjustment_tau: 1.0
+  l2_weight_shrinkage: 0.01
+transductive:
+  enabled: true
+  cosine_threshold: 0.78
+  exclusivity_weight: 0.5
+  slack_margin: 1.5
